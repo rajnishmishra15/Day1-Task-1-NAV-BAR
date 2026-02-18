@@ -1,5 +1,7 @@
 const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
+const themeToggle = document.getElementById('themeToggle');
+const body = document.body;
 
 function toggleMenu(){
     navLinks.classList.toggle('show');
@@ -32,3 +34,34 @@ function setActiveLink(){
 
 window.addEventListener('scroll', setActiveLink);
 setActiveLink();
+
+// Theme (dark/light) toggle with persistence
+function applyTheme(theme){
+    if(theme === 'light'){
+        body.classList.add('light');
+        if(themeToggle) themeToggle.textContent = '☀️';
+    } else {
+        body.classList.remove('light');
+        if(themeToggle) themeToggle.textContent = '🌙';
+    }
+}
+
+function toggleTheme(){
+    const isLight = body.classList.toggle('light');
+    applyTheme(isLight ? 'light' : 'dark');
+    localStorage.setItem('theme', isLight ? 'light' : 'dark');
+}
+
+if(themeToggle){
+    themeToggle.addEventListener('click', toggleTheme);
+}
+
+// initialize theme from localStorage or system
+const saved = localStorage.getItem('theme');
+if(saved){
+    applyTheme(saved);
+} else if(window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches){
+    applyTheme('light');
+} else {
+    applyTheme('dark');
+}

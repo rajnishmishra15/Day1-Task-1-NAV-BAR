@@ -1,105 +1,69 @@
-# 🌐 Digital Agency Responsive Website
+# 🌐 Digital Agency — Responsive Website
 
-A fully responsive modern website built using **HTML, CSS (Flexbox & Grid), and JavaScript**.
-
-This project is designed to work smoothly on both **Desktop 💻 and Mobile 📱** screens without using any CSS frameworks like Bootstrap or Tailwind.
+A modern, responsive website built with **HTML, CSS (Flexbox & Grid)** and **vanilla JavaScript**. No CSS frameworks are used.
 
 ---
 
-## 🚀 Features
+## 🚀 Highlights & New Features
 
-✅ Responsive Navbar (Desktop + Mobile Hamburger Menu)  
-✅ Hero Section with CTA Button  
-✅ Services Section using CSS Grid  
-✅ Footer with Social Icons  
-✅ Mobile-Friendly Layout  
-✅ Clean and Modern UI  
-❌ No Bootstrap  
-❌ No Tailwind  
+- Responsive, sticky navbar with desktop links and a mobile hamburger menu.
+- Dark / Light theme toggle in the navbar (persists via `localStorage`).
+- Hero section with clear CTAs.
+- Services laid out with CSS Grid; cards have glassy backgrounds and hover lift micro-interactions.
+- Buttons animate on hover/press for subtle feedback.
 
 ---
 
 ## 🛠 Tech Stack
 
 - HTML5
-- CSS3 (Flexbox + Grid)
-- JavaScript
+- CSS3 (Custom properties, Flexbox, Grid)
+- JavaScript (ES6)
 
 ---
 
-## 📱 Responsive Design
+## 📁 Files of Interest
 
-The website adapts to:
-
-- Desktop Screens
-- Tablets
-- Mobile Devices
-
-Mobile view includes:
-
-✔ Collapsible Hamburger Menu  
-✔ Single-column Services Layout  
-✔ Optimized Typography  
+- `index.html` — markup and the new theme toggle button.
+- `style.css` — variables, `body.light` overrides for light mode, hover/micro-interaction styles, sticky navbar rules.
+- `script.js` — mobile menu toggle, close-on-link-click, active link highlighting, theme toggle and persistence.
+- `Prompts.md` — updated to document prompts and implemented changes.
 
 ---
 
-## 📂 Project Structure
+## ▶ How to Run / Quick Start
 
+1. Open the project folder in your file manager or editor.
+2. Open `index.html` in a browser (double-click or right-click → Open with).
 
----
-
-## 🎯 Sections Included
-
-### 🔹 Navbar
-- Logo on left
-- Navigation links on right
-- Hamburger menu on mobile
-
-### 🔹 Hero Section
-- Catchy headline
-- Sub-headline
-- Call-to-action button
-
-### 🔹 Services Section
-- SEO
-- Web Development
-- Marketing
-
-Built using CSS Grid.
-
-### 🔹 Footer
-- Copyright
-- Social Icons
+No build step or server is required for basic testing.
 
 ---
 
-## ▶ How to Run
+## ✅ Quick Test Checklist
 
-1. Download or Clone the repository
-
-
-in your browser.
-
----
-
-## 📌 Learning Objective
-
-This project demonstrates:
-
-- Responsive Design
-- Flexbox Layout
-- CSS Grid Layout
-- Mobile Navigation Handling
+1. Open [index.html](index.html) in a browser.
+2. Verify the navbar stays at the top while scrolling (sticky).
+3. Resize the window to mobile width and click the hamburger to open/close the menu.
+4. Click any nav link — on small screens the menu should close automatically.
+5. Click the moon/sun button in the navbar to toggle theme; reload the page — the selected theme should persist.
+6. Hover the CTAs and service cards to observe micro-interactions (scale / lift and shadow).
 
 ---
 
-## 📸 Preview
+## 🔧 Developer Notes
 
-Works on:
+- Theme toggle works by toggling the `light` class on `<body>`; CSS variables in `body.light` override colors.
+- Theme is stored in `localStorage` under the key `theme` with values `'light'` or `'dark'`.
+- Micro-interactions use CSS transforms and transitions for smooth, accessible feedback.
 
-✔ Mobile  
-✔ Tablet  
-✔ Desktop  
+---
+
+## 👷‍♂️ Future Improvements
+
+- Replace emoji icons with accessible SVG icons.
+- Add smooth navbar background transition on scroll.
+- Add an optional contact form with validation and backend integration.
 
 ---
 
@@ -109,12 +73,4 @@ Works on:
 
 ---
 
-## ⭐ Future Improvements
-
-- Add animations
-- Add dark mode
-- Add scroll effects
-- Add images & icons
-
----
-
+If you'd like, I can also commit these documentation updates and run a quick local preview script.
