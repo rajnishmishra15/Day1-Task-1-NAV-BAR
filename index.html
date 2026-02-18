@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Agency</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <meta name="theme-color" content="#0f1724" />
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="container nav-row">
+            <a class="logo" href="#">My<span class="logo-accent">Brand</span></a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div class="container hero-card">
+            <div class="hero-left">
+                <h1>We build beautiful digital experiences</h1>
+                <p class="lead">Design-led development and growth strategies to help your brand stand out.</p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="#contact">Get Started</a>
+                    <a class="btn btn-ghost" href="#services">Our Services</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="device-mock">
+                    <svg width="220" height="360" viewBox="0 0 220 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="2" y="2" width="216" height="356" rx="20" fill="url(#g)"/>
+                        <defs>
+                            <linearGradient id="g" x1="0" x2="1">
+                                <stop offset="0" stop-color="#667eea"/>
+                                <stop offset="1" stop-color="#764ba2"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-sub">Creative services that deliver measurable results.</p>
+
+            <div class="service-container">
+                <article class="service-box">
+                    <div class="icon">🔍</div>
+                    <h3>SEO & Analytics</h3>
+                    <p>Improve visibility and convert more users with data-driven SEO.</p>
+                </article>
+
+                <article class="service-box">
+                    <div class="icon">💻</div>
+                    <h3>Web Development</h3>
+                    <p>Fast, accessible, and maintainable websites tailored to your needs.</p>
+                </article>
+
+                <article class="service-box">
+                    <div class="icon">📣</div>
+                    <h3>Digital Marketing</h3>
+                    <p>Targeted campaigns that grow audience and revenue.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <h2>About Us</h2>
+                    <p>We’re a focused team crafting delightful digital products and meaningful growth strategies.</p>
+                </div>
+                <div>
+                    <h3>Our approach</h3>
+                    <ul>
+                        <li>User-first design</li>
+                        <li>Performance and accessibility</li>
+                        <li>Iterative delivery</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container contact-card">
+            <h2>Contact Us</h2>
+            <p>Ready to start? Send us a message and we’ll reply within one business day.</p>
+            <a class="btn btn-primary" href="mailto:hello@mybrand.com">hello@mybrand.com</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container footer-row">
+        <p>© 2026 MyBrand. All rights reserved.</p>
+        <div class="social">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Instagram</a>
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
